@@ -1,0 +1,88 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+body {
+  background-image: url(https://t3.ftcdn.net/jpg/08/68/51/04/360_F_868510427_vsvN67LV1zSmLMyXMOFG05tRCmTAj1xL.jpg);
+  background-size: 100% 750px;
+}
+.container {
+  width: 480px;
+  height: 550px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  border-radius: 46px;
+  margin-top: 7%;
+  margin-left: 35%;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* sabko vertical center karega */
+}
+
+.container text {
+  position: relative;
+  top: 40px;
+}
+.container h1 {
+  color: aquamarine;
+  margin-top: 40px;   /* yaha value badha kar adjust kar sakte ho */
+  margin-bottom: 20px;
+}
+
+
+.inp1 {
+  border: none;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  border-bottom: 4px solid white;
+  width: 260px;
+  font-size: 23px;
+  margin-top: 35px;
+  outline: none;
+}
+
+.inp2 {
+  border: none;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  border-bottom: 4px solid white;
+  width: 260px;
+  font-size: 23px;
+  margin-top: 45px;
+  outline: none;
+}
+.text button {
+  width: 260px;
+  height: 45px;
+  background-color: aquamarine;
+  color: black;
+  border: none;
+  font-size: 20px;
+  border-radius: 26px;
+  margin-top: 33px;
+}
+
+button a {
+  text-decoration: none;
+  color: rgb(13, 128, 182);
+}
+
+button:hover {
+  border: 4px solid aquamarine;
+  color: aqua;
+  font-size: 25px;
+  background-color: black;
+}
+
+p {
+  margin-top: 40px;
+  font-size: 19px;
+}
+p span {
+  color: aquamarine;
+}
